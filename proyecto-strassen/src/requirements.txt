@@ -1,5 +1,0 @@
-pydicom
-matplotlib
-numpy<2
-opencv-python-headless
-plotly
